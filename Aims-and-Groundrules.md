@@ -21,3 +21,16 @@ Each project library should have:
 * Extensive documentation with clear instructions on usage.
 * Comment coverage via summary/documentation comments.
 * Visual components should be based on Ionic and/or angular material.
+* Project folder structure should be as follows:
+```
+|- projects/chapichapi
+    |- ngx-some-library
+        |- src
+            |- lib
+                |- components
+                |- interceptors
+                |- models
+                |- services
+            |- ngx-some-library.module.ts
+...
+```
