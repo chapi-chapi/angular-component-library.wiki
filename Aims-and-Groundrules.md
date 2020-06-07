@@ -20,3 +20,4 @@ Each project library should have:
 * Cypress tests where applicable.
 * Extensive documentation with clear instructions on usage.
 * Comment coverage via summary/documentation comments.
+* Visual components should be based on Ionic and/or angular material.
